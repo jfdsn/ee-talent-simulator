@@ -858,7 +858,7 @@
         },
         {
             "id": "Quick Steps",
-            "icon": "thief/camouflage.webp",
+            "icon": "thief/quick-steps.webp",
             "row": 3,
             "col": 4,
             "maxLevel": 5,
@@ -6114,6 +6114,187 @@
             "col": 8,
             "maxLevel": 5,
             "description": "For each level up, Charge Command's cooldown -3%."
+        }
+    ],
+    "assassin": [
+        {
+            "id": "Art of Deception",
+            "icon": "thief/art-of-deception.webp",
+            "row": 1,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, EVA +1%."
+        },
+        {
+            "id": "Dagger Fighter",
+            "icon": "thief/dagger-fighter.webp",
+            "row": 1,
+            "col": 2,
+            "maxLevel": 20,
+            "description": "For each level up, when equipped with a Dagger, weapon's P-ATK & M-ATK +1%."
+        },
+        {
+            "id": "Assassination Expansion",
+            "icon": "thief/shadow-stab.webp",
+            "row": 1,
+            "col": 3,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Shadow Stab +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Dagger Fighter",
+                "to": "Assassination Expansion"
+            }
+        },
+        {
+            "id": "Hands of Illusions",
+            "icon": "thief/hand-of-illusions.webp",
+            "row": 1,
+            "col": 5,
+            "maxLevel": 10,
+            "description": "For each level up, AGI +1%."
+        },
+        {
+            "id": "Killing Trail",
+            "icon": "thief/camouflage.webp",
+            "row": 1,
+            "col": 6,
+            "maxLevel": 5,
+            "description": "For each level up, Camouflage's cooldown -3%.",
+            "dependency": {
+                "level": 5,
+                "from": "Hands of Illusions",
+                "to": "Killing Trail"
+            }
+        },
+        {
+            "id": "Resistance Enhancement",
+            "icon": "thief/resistance-enhancement.webp",
+            "row": 1,
+            "col": 8,
+            "maxLevel": 5,
+            "description": "For each level up, all Physical Resistances +1%."
+        },
+        {
+            "id": "Theft Art",
+            "icon": "thief/art-of-the-theft.webp",
+            "row": 2,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, ATK SPD +1%."
+        },
+        {
+            "id": "Art of Throwing",
+            "icon": "thief/art-of-throwing.webp",
+            "row": 2,
+            "col": 2,
+            "maxLevel": 20,
+            "description": "For each level up, ACC +2%."
+        },
+        {
+            "id": "Insight",
+            "icon": "thief/art-of-insight.webp",
+            "row": 2,
+            "col": 3,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT Rate +1%."
+        },
+        {
+            "id": "Killing Essentials",
+            "icon": "thief/deadly-slices.webp",
+            "row": 2,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Deadly Slices +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Insight",
+                "to": "Killing Essentials"
+            }
+        },
+        {
+            "id": "Opportunism",
+            "icon": "thief/opportunist.webp",
+            "row": 2,
+            "col": 6,
+            "maxLevel": 10,
+            "description": "For each level up, LCK +1%."
+        },
+        {
+            "id": "Dark Attack on the World",
+            "icon": "thief/night-walk.webp",
+            "row": 2,
+            "col": 8,
+            "maxLevel": 5,
+            "description": "For each level up, increase Shadow Stab, Neck Stab, and Deadly Slices's CRIT Rate +2%.",
+            "dependency": {
+                "level": 5,
+                "from": "Opportunism",
+                "to": "Dark Attack on the World"
+            }
+        },
+        {
+            "id": "Assassination",
+            "icon": "thief/art-of-assassination.webp",
+            "row": 3,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT DMG +2%."
+        },
+        {
+            "id": "Decapitate",
+            "icon": "thief/neck-slash.webp",
+            "row": 3,
+            "col": 3,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Neck Slash +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Assassination",
+                "to": "Decapitate"
+            }
+        },
+        {
+            "id": "Quick Steps",
+            "icon": "thief/quick-steps.webp",
+            "row": 3,
+            "col": 4,
+            "maxLevel": 5,
+            "description": "For each level up, Move SPD +1%."
+        },
+        {
+            "id": "Breath Holding",
+            "icon": "thief/assassination.webp",
+            "row": 3,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, Assassination's duration +0.4 sec.",
+            "dependency": {
+                "level": 5,
+                "from": "Quick Steps",
+                "to": "Breath Holding"
+            }
+        },
+        {
+            "id": "Misty Feather Step",
+            "icon": "thief/misty-wanderer.webp",
+            "row": 3,
+            "col": 7,
+            "maxLevel": 10,
+            "description": "For each level up, Misty Wanderer duration +0.8 sec."
+        },
+        {
+            "id": "Patience",
+            "icon": "thief/killing-form.webp",
+            "row": 3,
+            "col": 8,
+            "maxLevel": 1,
+            "description": "While under the effect of \"Killing Form\", attacking has a 10% chance to increase P-ATK by 3% for 6 seconds.",
+            "dependency": {
+                "level": 5,
+                "from": "Misty Feather Step",
+                "to": "Patience"
+            }
         }
     ]
 }
