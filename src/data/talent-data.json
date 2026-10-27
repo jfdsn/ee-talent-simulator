@@ -6296,5 +6296,186 @@
                 "to": "Patience"
             }
         }
+    ],
+    "holy sage": [
+        {
+            "id": "Sacred Code Training",
+            "icon": "sage/holy-book-training.webp",
+            "row": 1,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, Cast SPD +1%."
+        },
+        {
+            "id": "Prayer Devotion",
+            "icon": "sage/spiritual-prayer.webp",
+            "row": 1,
+            "col": 2,
+            "maxLevel": 20,
+            "description": "For each level up, G-Healing +1%."
+        },
+        {
+            "id": "Holy Spirit Reconciliation",
+            "icon": "sage/holy-spirit-reconcile.webp",
+            "row": 1,
+            "col": 3,
+            "maxLevel": 10,
+            "description": "For each level up, WIS +1%."
+        },
+        {
+            "id": "Morality",
+            "icon": "sage/six-wing-hammer.webp",
+            "row": 1,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, Six Wing Hammer's healing effect +2%.",
+            "dependency": {
+                "level": 5,
+                "from": "Holy Spirit Reconciliation",
+                "to": "Morality"
+            }
+        },
+        {
+            "id": "Psionic Light",
+            "icon": "sage/aura-saints-embrace.webp",
+            "row": 1,
+            "col": 6,
+            "maxLevel": 10,
+            "description": "For each level up, Aura: Saint's Embrace duration +1 sec."
+        },
+        {
+            "id": "Holy Book Breath",
+            "icon": "sage/blessed-ones.webp",
+            "row": 1,
+            "col": 8,
+            "maxLevel": 5,
+            "description": "For each level up, Blessed Ones healing effect +2%.",
+            "dependency": {
+                "level": 5,
+                "from": "Psionic Light",
+                "to": "Holy Book Breath"
+            }
+        },
+        {
+            "id": "Sage Tactic",
+            "icon": "sage/sage-tactic.webp",
+            "row": 2,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT Rate & M-CRIT Rate +1%."
+        },
+        {
+            "id": "Seasoned Veteran",
+            "icon": "sage/seasoned-veteran.webp",
+            "row": 2,
+            "col": 2,
+            "maxLevel": 10,
+            "description": "For each level up, all Physical Resistances +1%."
+        },
+        {
+            "id": "Community Construction",
+            "icon": "sage/sacramental-make-up.webp",
+            "row": 2,
+            "col": 4,
+            "maxLevel": 10,
+            "description": "For each level up, Max HP +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Seasoned Veteran",
+                "to": "Community Construction"
+            }
+        },
+        {                   
+            "id": "Sacred Hammer Doctrine",
+            "icon": "sage/aura-angels-blessing.webp",
+            "row": 2,
+            "col": 6,
+            "maxLevel": 10,
+            "description": "For each level up, Aura: Angel's Blessing duration +1 sec."
+        },
+        {
+            "id": "God's Light Shines",
+            "icon": "sage/divine-favor.webp",
+            "row": 2,
+            "col": 8,
+            "maxLevel": 1,
+            "description": "When using Divine Favor, cooldown -10% and duration +2 sec.",
+            "dependency": {
+                "level": 5,
+                "from": "Sacred Hammer Doctrine",
+                "to": "God's Light Shines"
+            }
+        },
+        {
+            "id": "Harsh Soul Training",
+            "icon": "sage/harsh-soul-training.webp",
+            "row": 3,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT DMG & M-CRIT DMG +2%."
+        },
+        {
+            "id": "Art of Hammer",
+            "icon": "sage/art-of-hammer.webp",
+            "row": 3,
+            "col": 2,
+            "maxLevel": 20,
+            "description": "For each level up, when equipped with a Hammer, weapon's P-ATK & M-ATK +1%."
+        },
+        {
+            "id": "Sage Skills",
+            "icon": "sage/archangels-hammer.webp",
+            "row": 3,
+            "col": 3,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Archangel's Hammer +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Art of Hammer",
+                "to": "Sage Skills"
+            }
+        },
+        {
+            "id": "Silent Penance",
+            "icon": "sage/silent-penance2.webp",
+            "row": 3,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, Malice -2%."
+        },
+        {
+            "id": "Sage's Prayer",
+            "icon": "sage/benediction.webp",
+            "row": 3,
+            "col": 6,
+            "maxLevel": 5,
+            "description": "For each level up, Benediction cooldown -5%.",
+            "dependency": {
+                "level": 5,
+                "from": "Silent Penance",
+                "to": "Sage's Prayer"
+            }
+        },
+        {
+            "id": "Sorrow of Aria",
+            "icon": "sage/aura-prayers-protection.webp",
+            "row": 3,
+            "col": 7,
+            "maxLevel": 10,
+            "description": "For each level up, Aura: Prayer's Protection duration +1 sec."
+        },
+        {
+            "id": "Cultivation of Spirits",
+            "icon": "sage/sacramental-make-up.webp",
+            "row": 3,
+            "col": 8,
+            "maxLevel": 5,
+            "description": "For each level up, CRIT DMG taken -2%.",
+            "dependency": {
+                "level": 5,
+                "from": "Sorrow of Aria",
+                "to": "Cultivation of Spirits"
+            }
+        }
     ]
 }
