@@ -6477,5 +6477,186 @@
                 "to": "Cultivation of Spirits"
             }
         }
+    ],
+    "celestial arrow": [
+        {
+            "id": "Survival",
+            "icon": "ranger/survival.webp",
+            "row": 1,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, EVA +1%."
+        },
+        {
+            "id": "God Strike",
+            "icon": "ranger/skylight-strike.webp",
+            "row": 1,
+            "col": 2,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Skylight Strike +2%.",
+            "dependency": {
+                "level": 5,
+                "from": "Survival",
+                "to": "God Strike"
+            }
+        },
+        {
+            "id": "Elimination",
+            "icon": "ranger/elimination.webp",
+            "row": 1,
+            "col": 3,
+            "maxLevel": 10,
+            "description": "For each level up, when equipped with a Bow, weapon's P-ATK & M-ATK +1%."
+        },
+        {
+            "id": "First Aid",
+            "icon": "ranger/first-aid.webp",
+            "row": 1,
+            "col": 4,
+            "maxLevel": 10,
+            "description": "For each level up, all Physical Resistances +1%."
+        },
+        {
+            "id": "Divine Burden",
+            "icon": "ranger/heavenly-disarm.webp",
+            "row": 1,
+            "col": 6,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Heavenly Disarm +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "First Aid",
+                "to": "Divine Burden"
+            }
+        },
+        {
+            "id": "Belief",
+            "icon": "ranger/holy-faith.webp",
+            "row": 1,
+            "col": 8,
+            "maxLevel": 10,
+            "description": "For each level up, Holy Faith duration +1 sec."
+        },
+        {
+            "id": "Advanced Stances",
+            "icon": "ranger/advanced-stances.webp",
+            "row": 2,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, ATK SPD +1%."
+        },
+        {
+            "id": "Holy Heaven",
+            "icon": "ranger/sacred-arrow.webp",
+            "row": 2,
+            "col": 3,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Sacred Arrow +2%.",
+            "dependency": {
+                "level": 5,
+                "from": "Advanced Stances",
+                "to": "Holy Heaven"
+            }
+        },
+        {
+            "id": "Experienced Skills",
+            "icon": "ranger/experienced-skills.webp",
+            "row": 2,
+            "col": 4,
+            "maxLevel": 10,
+            "description": "For each level up, MP consumption -1%."
+        },
+        {
+            "id": "Distraction",
+            "icon": "ranger/distraction.webp",
+            "row": 2,
+            "col": 6,
+            "maxLevel": 5,
+            "description": "For each level up, Malice -2%."
+        },
+        {
+            "id": "Art of the Sniper",
+            "icon": "ranger/art-of-the-sniper.webp",
+            "row": 2,
+            "col": 7,
+            "maxLevel": 20,
+            "description": "For each level up, ACC +2%."
+        },
+        {
+            "id": "God Punishment",
+            "icon": "ranger/contract-holy-dragon.webp",
+            "row": 2,
+            "col": 8,
+            "maxLevel": 5,
+            "description": "For each level up, Contract: Holy Dragon cooldown -4%.",
+            "dependency": {
+                "level": 10,
+                "from": "Art of the Sniper",
+                "to": "God Punishment"
+            }
+        },
+        {
+            "id": "Luring",
+            "icon": "ranger/luring.webp",
+            "row": 3,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT DMG +2%."
+        },
+        {
+            "id": "God Bless",
+            "icon": "ranger/amaterasu.webp",
+            "row": 3,
+            "col": 2,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Amaterasu +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Luring",
+                "to": "God Bless"
+            }
+        },
+        {
+            "id": "Geographical Knowledge",
+            "icon": "ranger/geographical-knowledge.webp",
+            "row": 3,
+            "col": 3,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT Rate +1%."
+        },
+        {
+            "id": "Hidden Energy",
+            "icon": "ranger/hidden.webp",
+            "row": 3,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, Hidden cooldown -4%.",
+            "dependency": {
+                "level": 5,
+                "from": "Geographical Knowledge",
+                "to": "Hidden Energy"
+            }
+        },
+        {
+            "id": "Stability Training",
+            "icon": "ranger/stability-training.webp",
+            "row": 3,
+            "col": 6,
+            "maxLevel": 10,
+            "description": "For each level up, STR +2%."
+        },
+        {
+            "id": "Heavenly Universe",
+            "icon": "ranger/holy-spirit.webp",
+            "row": 3,
+            "col": 8,
+            "maxLevel": 5,
+            "description": "For each level up, Holy Spirit cooldown -3%.",
+            "dependency": {
+                "level": 5,
+                "from": "Stability Training",
+                "to": "Heavenly Universe"
+            }
+        }
     ]
 }
