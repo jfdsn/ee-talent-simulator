@@ -31,6 +31,7 @@ const classes = [
     { id: 29, name: 'rakshasa', icon: 'assets/martial/rakshasa-icon.webp', type: 'awakened' },
     { id: 30, name: 'blade master', icon: 'assets/samurai/blade-master-icon.webp', type: 'awakened' },
     { id: 31, name: 'assassin', icon: 'assets/thief/assassin-icon.webp', type: 'awakened' },
+    { id: 32, name: 'blade acrobat', icon: 'assets/blade/blade-acrobat-icon.webp', type: 'awakened' },
     { id: 37, name: 'reaver', icon: 'assets/inquisitor/reaver-icon.webp', type: 'awakened' },
     { id: 38, name: 'devil hunter', icon: 'assets/hunter/devil-hunter-icon.webp', type: 'awakened' },
     { id: 39, name: 'mecha ares', icon: 'assets/engineer/mecha-ares-icon.webp', type: 'awakened' },

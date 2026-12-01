@@ -6658,5 +6658,191 @@
                 "to": "Heavenly Universe"
             }
         }
+    ],
+    "blade acrobat": [
+        {
+            "id": "Advanced Spin",
+            "icon": "blade/advanced-spin.webp",
+            "row": 1,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, EVA +1%."
+        },
+        {
+            "id": "Advanced Steps",
+            "icon": "blade/advanced-steps.webp",
+            "row": 1,
+            "col": 2,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT Rate +1%."
+        },
+        {
+            "id": "Ballet",
+            "icon": "blade/ballet.webp",
+            "row": 1,
+            "col": 3,
+            "maxLevel": 10,
+            "description": "For each level up, ACC +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Advanced Steps",
+                "to": "Ballet"
+            }
+        },
+        {
+            "id": "Modern Dance",
+            "icon": "blade/modern-dance.webp",
+            "row": 1,
+            "col": 4,
+            "maxLevel": 10,
+            "description": "For each level up, Move SPD +1%."
+        },
+        {
+            "id": "Dynamic Rhythm",
+            "icon": "blade/magical-rhythm.webp",
+            "row": 1,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, Magical Rhythm cooldown -4%.",
+            "dependency": {
+                "level": 5,
+                "from": "Modern Dance",
+                "to": "Dynamic Rhythm"
+            }
+        },
+        {
+            "id": "Combat Skills Training",
+            "icon": "blade/combat-skills-training.webp",
+            "row": 1,
+            "col": 6,
+            "maxLevel": 5,
+            "description": "For each level up, STR +1%."
+        },
+        {
+            "id": "Charming Light",
+            "icon": "blade/electrifying-rhythm.webp",
+            "row": 1,
+            "col": 7,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Electrifying Rhythm +3%.",
+            "dependency": {
+                "level": 5,
+                "from": "Combat Skills Training",
+                "to": "Charming Light"
+            }
+        },
+        {
+            "id": "Sword Dance",
+            "icon": "blade/sword-dance.webp",
+            "row": 2,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, CRIT DMG +2%."
+        },
+        {
+            "id": "Yoga",
+            "icon": "blade/yoga.webp",
+            "row": 2,
+            "col": 2,
+            "maxLevel": 20,
+            "description": "For each level up, AGI +1%."
+        },
+        {
+            "id": "Sword Shadow",
+            "icon": "blade/absentminded-seduction.webp",
+            "row": 2,
+            "col": 4,
+            "maxLevel": 5,
+            "description": "For each level up, Absentminded Seduction's duration +1 sec.",
+            "dependency": {
+                "level": 10,
+                "from": "Yoga",
+                "to": "Sword Shadow"
+            }
+        },
+        {
+            "id": "Stars of Tomorrow",
+            "icon": "blade/stars-of-tomorrow.webp",
+            "row": 2,
+            "col": 6,
+            "maxLevel": 10,
+            "description": "For each level up, LCK +1%."
+        },
+        {
+            "id": "Dark Night",
+            "icon": "blade/darknight-dance.webp",
+            "row": 2,
+            "col": 8,
+            "maxLevel": 1,
+            "description": "When using Darknight Dance, cooldown -15% and duration +2 sec.",
+            "dependency": {
+                "level": 5,
+                "from": "Stars of Tomorrow",
+                "to": "Dark Night"
+            }
+        },
+        {
+            "id": "Ritual Dance",
+            "icon": "blade/ritual-dance.webp",
+            "row": 3,
+            "col": 1,
+            "maxLevel": 20,
+            "description": "For each level up, ATK SPD +1%."
+        },
+        {
+            "id": "Star Code",
+            "icon": "blade/stardom.webp",
+            "row": 3,
+            "col": 2,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Stardom +3%.",
+            "dependency": {
+                "level": 10,
+                "from": "Ritual Dance",
+                "to": "Star Code"
+            }
+        },
+        {
+            "id": "Sword Art",
+            "icon": "blade/art-of-the-sword.webp",
+            "row": 3,
+            "col": 3,
+            "maxLevel": 20,
+            "description": "For each level up, when equipped with a Sword, weapon's P-ATK & M-ATK +1%."
+        },
+        {
+            "id": "Blade Flurry",
+            "icon": "blade/sword-dance2.webp",
+            "row": 3,
+            "col": 5,
+            "maxLevel": 5,
+            "description": "For each level up, DMG from Sword Dance +2%.",
+            "dependency": {
+                "level": 10,
+                "from": "Sword Art",
+                "to": "Blade Flurry"
+            }
+        },
+        {
+            "id": "War Dance",
+            "icon": "blade/victory-dance.webp",
+            "row": 3,
+            "col": 7,
+            "maxLevel": 10,
+            "description": "For each level up, Victory Dance duration +1 sec."
+        },
+        {
+            "id": "Wonderful Dance",
+            "icon": "blade/distracting-dance.webp",
+            "row": 3,
+            "col": 8,
+            "maxLevel": 10,
+            "description": "For each level up, Distracting Dance cooldown -5%.",
+            "dependency": {
+                "level": 5,
+                "from": "War Dance",
+                "to": "Wonderful Dance"
+            }
+        }
     ]
 }
